@@ -918,7 +918,6 @@
         <a href="#contact" class="btn btn-red btn-wide" id="ctaStart" onclick="trackConversion()">Start Your Story <span aria-hidden="true">&rarr;</span></a>
         <div>
           <a href="#" class="btn btn-line" id="ctaRent" aria-disabled="true" role="link" tabindex="0">Rent the Film</a>
-          <span class="rent-note" id="rentNote">Coming soon</span>
         </div>
       </div>
       <div class="cs-cta-links reveal">
@@ -1085,11 +1084,10 @@
   if (isSet(LINKS.booking)) { ctaBooking.href = LINKS.booking; ctaBooking.target = '_blank'; ctaBooking.rel = 'noopener'; ctaBooking.hidden = false; }
 
   // Rent the film: links to the film's rental page
-  const ctaRent = document.getElementById('ctaRent'), rentNote = document.getElementById('rentNote');
+  const ctaRent = document.getElementById('ctaRent');
   if (isSet(LINKS.hiway)) {
     ctaRent.href = LINKS.hiway; ctaRent.target = '_blank'; ctaRent.rel = 'noopener';
     ctaRent.removeAttribute('aria-disabled'); ctaRent.removeAttribute('role'); ctaRent.classList.add('btn-white'); ctaRent.classList.remove('btn-line');
-    rentNote.hidden = true;
   } else {
     ctaRent.setAttribute('aria-label', 'Rent the film, coming soon');
     ctaRent.addEventListener('click', e => e.preventDefault());
