@@ -53,7 +53,7 @@
       "inLanguage": "en",
       "description": "A documentary about Old Town Newhall. After a fire in August 2026 displaced several local businesses, Rise from the Ashes tells the community's story with care, centered on rebuilding and hope.",
       "image": "https://img.youtube.com/vi/0SlRijEHTu4/maxresdefault.jpg",
-      "url": "https://joseperezfilms.github.io/risefromtheashesdocumentary/",
+      "url": "https://risefromtheashesfilm.com/",
       "locationCreated": { "@type": "Place", "name": "Old Town Newhall, Santa Clarita, CA" },
       "director": { "@type": "Person", "name": "Jose Perez" },
       "producer": { "@type": "Person", "name": "Jose Perez" },
@@ -923,7 +923,7 @@
       </div>
       <div class="cs-cta-links reveal">
         <a href="#" class="textlink" id="ctaBooking" hidden>Or book a call &rarr;</a>
-        <a href="https://joseperezfilms.github.io/risefromtheashesdocumentary/" class="textlink" target="_blank" rel="noopener">Visit the film's page &rarr;</a>
+        <a href="https://risefromtheashesfilm.com/" class="textlink" target="_blank" rel="noopener">Visit the film's page &rarr;</a>
       </div>
     </div>
   </section>
@@ -1072,7 +1072,7 @@
   const LINKS = {
     stripe:  "[STRIPE_LINK]",        // "Start your story" button
     booking: "[BOOKING_LINK]",       // "Or book a call" link
-    hiway:   "[HIWAY_RENTAL_LINK]"   // "Rent the film" button
+    hiway:   "https://risefromtheashesfilm.com/"   // "Rent the film" button
   };
   const isSet = v => v && !v.startsWith('[');
 
@@ -1084,7 +1084,7 @@
   const ctaBooking = document.getElementById('ctaBooking');
   if (isSet(LINKS.booking)) { ctaBooking.href = LINKS.booking; ctaBooking.target = '_blank'; ctaBooking.rel = 'noopener'; ctaBooking.hidden = false; }
 
-  // Rent the film: disabled and labeled "Coming after December 12" until the Hiway link is set
+  // Rent the film: links to the film's rental page
   const ctaRent = document.getElementById('ctaRent'), rentNote = document.getElementById('rentNote');
   if (isSet(LINKS.hiway)) {
     ctaRent.href = LINKS.hiway; ctaRent.target = '_blank'; ctaRent.rel = 'noopener';
