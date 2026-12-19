@@ -155,7 +155,7 @@
     <a href="https://www.joseperezfilms.com/" class="logo" aria-label="Jose Perez Films, home">
       <span class="wide">Jose Perez Films</span><span class="marker">#ShotbyaHuman</span>
     </a>
-    <a href="#buy" class="btn btn-white" id="navBtn">Join the list</a>
+    <a href="#buy" class="btn btn-white" id="navBtn">Get the playbook</a>
   </div>
 </header>
 
@@ -167,7 +167,7 @@
       <h1 class="wide h-xl">The Brand Film <span class="hl">Playbook</span></h1>
       <p class="serif-lead">A great eye does not get you paid. <em>A clear process does.</em></p>
       <p class="serif-lead">Find the client, price the job, film the story and deliver it. For people who already know how to shoot and want to sell brand films to businesses.</p>
-      <a href="#buy" class="btn btn-red btn-wide" id="heroBtn">Join the list</a>
+      <a href="#buy" class="btn btn-red btn-wide" id="heroBtn">Get the playbook, $27</a>
       <p class="terms">$27. 18 page PDF with fillable worksheets. All sales final.</p>
     </div>
     <div class="cover">
@@ -229,20 +229,8 @@
       <p>One PDF, 18 pages, with worksheets you can fill in and reuse for each client.</p>
     </div>
     <div class="buybox">
-      <div id="buyNow" hidden>
-        <a id="buyBtn" href="#buy" class="btn btn-red btn-wide">Buy the playbook, $27</a>
-      </div>
-      <div id="notify" style="width:100%">
-        <form id="notifyForm" action="https://formspree.io/f/xrevgqwy" method="POST">
-          <p>The playbook opens soon. Leave your email and I'll send you the link.</p>
-          <input type="hidden" name="_subject" value="Brand Film Playbook waitlist (joseperezfilms.com)">
-          <input type="hidden" name="site" value="joseperezfilms.com/playbook">
-          <input type="hidden" name="came_from" id="came_from" value="direct">
-          <div class="hp" aria-hidden="true"><label for="f-gotcha">Leave blank</label><input id="f-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
-          <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-          <button type="submit" class="btn btn-red btn-wide" id="sendBtn">Email me the link</button>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-        </form>
+      <div id="buyNow">
+        <a id="buyBtn" href="https://buy.stripe.com/00w8wP1pAesQ0H9eKx3sI0y" class="btn btn-red btn-wide">Buy the playbook, $27</a>
       </div>
       <p class="fine"><strong>All sales are final.</strong> Because this is a digital download, there are no refunds. Results depend on your work and market, and no income is promised.</p>
       <p class="fine">Trouble with your file? Email <a href="mailto:joseperezfilms@gmail.com">joseperezfilms@gmail.com</a>.</p>
@@ -259,44 +247,6 @@
   </div>
 </footer>
 
-<script>
-  // PASTE YOUR CHECKOUT LINK BETWEEN THE QUOTES (Gumroad, Stan or Stripe).
-  // While this is empty, the page collects emails instead of showing a buy button.
-  var BUY_LINK = "https://buy.stripe.com/00w8wP1pAesQ0H9eKx3sI0y";
 
-  if (/^https:\/\//.test(BUY_LINK)) {
-    document.getElementById('buyBtn').href = BUY_LINK;
-    document.getElementById('heroBtn').textContent = 'Get the playbook, $27';
-    document.getElementById('navBtn').textContent = 'Get the playbook';
-    document.getElementById('buyNow').hidden = false;
-    document.getElementById('notify').hidden = true;
-  }
-
-  (function(){
-    var p = new URLSearchParams(location.search);
-    var src = p.get('from') || p.get('utm_source');
-    if (!src && /threads/i.test(document.referrer)) src = 'threads';
-    if (!src && /instagram/i.test(document.referrer)) src = 'instagram';
-    if (src) document.getElementById('came_from').value = src.slice(0, 60);
-  })();
-
-  var form = document.getElementById('notifyForm');
-  var status = document.getElementById('formStatus');
-  var btn = document.getElementById('sendBtn');
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    btn.disabled = true; status.className = 'form-status'; status.textContent = 'Sending…';
-    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
-      .then(function(r){
-        if (!r.ok) throw new Error('bad');
-        form.innerHTML = '<p role="status"><strong>You are on the list.</strong> I will email you when the playbook opens.</p>';
-      })
-      .catch(function(){
-        btn.disabled = false;
-        status.className = 'form-status err';
-        status.textContent = "That didn't go through. Try again, or email joseperezfilms@gmail.com.";
-      });
-  });
-</script>
 </body>
 </html>
