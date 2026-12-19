@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Brand Film Playbook | Jose Perez Films</title>
+<meta name="description" content="Find the client, price the job, film the story and deliver it. An 18 page PDF with fillable worksheets by director Jose Perez.">
+<link rel="canonical" href="https://joseperezfilms.com/playbook.html">
+<meta property="og:title" content="The Brand Film Playbook">
+<meta property="og:description" content="Find the client, price the job, film the story and deliver it. An 18 page PDF with fillable worksheets by director Jose Perez.">
+<meta property="og:image" content="https://www.joseperezfilms.com/playbook-cover.jpg">
+<meta property="og:url" content="https://www.joseperezfilms.com/playbook.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,700..900&family=Space+Mono:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+  /* Same styles as joseperezfilms.com so this page matches the main site exactly */
+  :root{
+    --ink:#0A0A0A; --ink-2:#121212; --paper:#FFFFFF; --fog:#F2F2F2; --stone:#C4C4C4;
+    --red:#E01A1A; --red-soft:#FF5B52;
+    --line-dark:rgba(255,255,255,.12); --muted-dark:#A9A9A4; --muted-light:#55554F;
+    --f-wide:'Archivo','Arial Black',Impact,sans-serif;
+    --f-mono:'Space Mono',ui-monospace,Menlo,monospace;
+    --f-serif:'Source Serif 4',Georgia,serif;
+    --f-mark:'Permanent Marker','Comic Sans MS',cursive;
+    --maxw:1180px;
+  }
+  *,*::before,*::after{box-sizing:border-box;}
+  [hidden]{display:none!important;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--f-serif);font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  @supports (overflow-x:clip){ body{overflow-x:clip;} }
+  img{max-width:100%;display:block;}
+  a{color:inherit;}
+  button{font:inherit;color:inherit;}
+  h1,h2,h3,p{margin:0;}
+  :focus-visible{outline:3px solid var(--red);outline-offset:3px;}
+
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left));}
+  @media(min-width:768px){ .wrap{padding:0 40px;} }
+  section{position:relative;padding:80px 0;}
+  @media(min-width:900px){ section{padding:112px 0;} }
+
+  .light{background:var(--paper);color:var(--ink);}
+  .fog{background:var(--fog);color:var(--ink);}
+  .grunge{background-color:#0B0B0B;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='s'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 9 -7.4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23s)' opacity='.55'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23b)' opacity='.09'/%3E%3C/svg%3E");}
+
+  .wide{font-family:var(--f-wide);font-weight:900;font-stretch:125%;text-transform:uppercase;line-height:.92;letter-spacing:-.005em;}
+  .h-xl{font-size:clamp(2.5rem,8.6vw,5.6rem);}
+  .h-md{font-size:clamp(1.9rem,5vw,3.4rem);}
+  .hl{background:var(--red);color:var(--ink);padding:.04em .12em 0;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+  .mono{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;}
+  .label{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;color:var(--red);font-weight:700;margin-bottom:18px;display:block;}
+  .grunge .label{color:var(--red-soft);}
+  .marker{font-family:var(--f-mark);font-size:clamp(1.15rem,2.4vw,1.6rem);line-height:1.2;transform:rotate(-2deg);display:inline-block;}
+  .serif-lead{font-size:clamp(1.12rem,1.6vw,1.32rem);line-height:1.45;max-width:40ch;color:#E6E6E1;}
+  .serif-lead em{color:var(--paper);font-weight:600;}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--f-mono);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;padding:18px 28px;border:1.5px solid transparent;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-red{background:var(--red);color:var(--ink);}
+  .btn-red:hover{background:#ff2a2a;}
+  .btn-white{background:var(--paper);color:var(--ink);}
+  .btn-line{border-color:currentColor;background:transparent;}
+  .btn-wide{font-family:var(--f-wide);font-stretch:125%;font-weight:900;letter-spacing:0;font-size:.95rem;}
+  .btn[disabled]{opacity:.55;cursor:wait;transform:none;}
+
+  /* NAV */
+  .nav{position:sticky;top:0;z-index:100;background:var(--ink);border-bottom:1px solid var(--line-dark);}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px;}
+  .logo{display:flex;align-items:baseline;gap:12px;text-decoration:none;flex-wrap:wrap;}
+  .logo .wide{font-size:clamp(1rem,2.2vw,1.45rem);line-height:1;}
+  .logo .amp{color:var(--red-soft);}
+  .logo .marker{font-size:.85rem;color:var(--red-soft);transform:rotate(-3deg);}
+  .nav .btn{padding:12px 20px;}
+  @media(max-width:560px){ .nav .btn{display:none;} }
+
+  /* HERO */
+  .hero{padding:72px 0 88px;overflow:hidden;}
+  @media(min-width:900px){ .hero{padding:104px 0 120px;} }
+  .hero-grid{display:grid;gap:48px;align-items:center;}
+  @media(min-width:960px){ .hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);} }
+  .hero-copy{display:grid;gap:26px;justify-items:start;}
+  .hero .marker{color:var(--red-soft);}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--muted-dark);}
+  .hero-photo{position:relative;max-width:420px;justify-self:center;width:100%;}
+  .hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;border:1.5px solid var(--line-dark);}
+  .hero-photo .tag{position:absolute;left:-10px;bottom:22px;background:var(--red);color:var(--ink);padding:10px 14px;font-family:var(--f-mono);font-weight:700;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;}
+  .hero-photo .marker{position:absolute;right:-6px;top:-18px;font-size:1.25rem;transform:rotate(4deg);}
+
+  /* FORM */
+  .form-grid{display:grid;gap:48px;}
+  @media(min-width:960px){ .form-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;} }
+  .form-intro{display:grid;gap:22px;align-content:start;}
+  .form-intro p{color:var(--muted-light);max-width:42ch;}
+  label{display:block;font-family:var(--f-mono);font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px;}
+  input,select,textarea{width:100%;font-family:var(--f-serif);font-size:1.05rem;padding:14px 15px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:0;}
+  textarea{min-height:140px;resize:vertical;}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red);}
+  .hp{position:absolute;left:-9999px;}
+  form .btn{justify-self:start;padding:22px 40px;}
+  @media(max-width:640px){ form .btn{width:100%;} }
+  .form-status{font-family:var(--f-mono);font-size:.8rem;letter-spacing:.04em;min-height:1.2em;}
+  .form-status.err{color:var(--red);}
+  .thanks{border:2px solid var(--ink);padding:36px;display:grid;gap:16px;}
+  .thanks h3{font-family:var(--f-wide);font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:clamp(1.6rem,4vw,2.4rem);line-height:.95;}
+
+  footer{padding:56px 0 calc(36px + env(safe-area-inset-bottom));border-top:1px solid var(--line-dark);}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;color:var(--muted-dark);font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;}
+  .foot a{text-decoration:none;}
+  .foot a:hover{color:var(--red-soft);}
+  @media(prefers-reduced-motion:reduce){ *{transition:none!important;scroll-behavior:auto!important;} }
+
+  /* PLAYBOOK */
+  form{display:grid;gap:20px;}
+  h1.wide,h2.wide,.said .wide{line-height:1.08;}
+  .hl{padding:0 .12em;}
+  .cover{position:relative;max-width:400px;width:100%;justify-self:center;}
+  .cover img{width:100%;height:auto;border:1.5px solid rgba(255,255,255,.28);box-shadow:0 24px 60px rgba(0,0,0,.6);}
+  .cover .tag{position:absolute;left:-10px;bottom:26px;background:var(--red);color:var(--ink);padding:10px 14px;font-family:var(--f-mono);font-weight:700;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;}
+  .terms{font-family:var(--f-mono);font-size:.8rem;line-height:1.7;color:var(--muted-dark);}
+  .list{list-style:none;margin:44px 0 0;padding:0;border-top:2px solid var(--ink);}
+  .list li{display:grid;gap:4px;padding:20px 0;border-bottom:1px solid var(--stone);}
+  .list b{font-family:var(--f-wide);font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:1.25rem;line-height:1.1;}
+  .list span{color:var(--muted-light);}
+  @media(min-width:800px){ .list li{grid-template-columns:minmax(0,.42fr) minmax(0,1fr);gap:32px;align-items:baseline;} }
+  .peek{display:grid;gap:28px;margin-top:44px;}
+  @media(min-width:760px){ .peek{grid-template-columns:1fr 1fr;gap:40px;} }
+  .peek figure{display:grid;gap:12px;margin:0;}
+  .peek img{width:100%;height:auto;border:1px solid var(--stone);background:#fff;}
+  .peek figcaption{font-family:var(--f-mono);font-size:.82rem;color:var(--muted-light);}
+  .said{display:grid;gap:26px;justify-items:start;}
+  .said .wide{max-width:17em;}
+  .said p:not(.wide):not(.terms){max-width:52ch;color:#E6E6E1;font-size:1.15rem;}
+  .about{display:grid;gap:44px;align-items:center;}
+  @media(min-width:860px){ .about{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:72px;} }
+  .about img{width:100%;max-width:400px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%;}
+  .about div{display:grid;gap:20px;}
+  .about p{max-width:54ch;color:var(--muted-light);}
+  .price{font-family:var(--f-wide);font-stretch:125%;font-weight:900;font-size:clamp(4rem,12vw,7rem);line-height:.85;}
+  .buybox{display:grid;gap:22px;align-content:start;justify-items:start;}
+  .buybox form{width:100%;}
+  .buybox .btn{padding:22px 36px;}
+  @media(max-width:640px){ .buybox .btn,.hero-copy .btn{width:100%;} }
+  .fine{font-size:1rem;color:var(--muted-light);max-width:52ch;}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="https://www.joseperezfilms.com/" class="logo" aria-label="Jose Perez Films, home">
+      <span class="wide">Jose Perez Films</span><span class="marker">#ShotbyaHuman</span>
+    </a>
+    <a href="#buy" class="btn btn-white" id="navBtn">Join the list</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero grunge">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 class="wide h-xl">The Brand Film <span class="hl">Playbook</span></h1>
+      <p class="serif-lead">A great eye does not get you paid. <em>A clear process does.</em></p>
+      <p class="serif-lead">Find the client, price the job, film the story and deliver it. For people who already know how to shoot and want to sell brand films to businesses.</p>
+      <a href="#buy" class="btn btn-red btn-wide" id="heroBtn">Join the list</a>
+      <p class="terms">$27. 18 page PDF with fillable worksheets. All sales final.</p>
+    </div>
+    <div class="cover">
+      <img src="playbook-cover.jpg" alt="Cover of The Brand Film Playbook by Jose Perez" width="935" height="1210">
+      <span class="tag">18 page PDF</span>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <h2 class="wide h-md">One brand film, <span class="hl">start to finish</span></h2>
+    <ul class="list">
+      <li><b>Position</b><span>Write an opener in 26 words or less that says what problem you solve.</span></li>
+      <li><b>Reach out</b><span>A prospect worksheet, an outreach email and two follow ups.</span></li>
+      <li><b>Ask</b><span>A client questionnaire that shapes the price, the story and the edit.</span></li>
+      <li><b>Price</b><span>A worksheet that builds your number from your real time and costs.</span></li>
+      <li><b>Offer</b><span>A one page offer that asks for payment first, and why I work that way.</span></li>
+      <li><b>Film</b><span>A story map, interview questions, a shot list and a call sheet.</span></li>
+      <li><b>Deliver</b><span>An edit plan, a handoff checklist and the messages to send after.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fog">
+  <div class="wrap">
+    <h2 class="wide h-md">Look inside</h2>
+    <div class="peek">
+      <figure><img src="playbook-pricing.jpg" alt="Pricing worksheet page with a worked example and blank boxes for your own numbers" width="935" height="1210" loading="lazy"><figcaption>Page 8. Type your own numbers next to the example.</figcaption></figure>
+      <figure><img src="playbook-questions.jpg" alt="Interview questions page with the reason behind each question" width="935" height="1210" loading="lazy"><figcaption>Page 12. Every question has a job.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="grunge">
+  <div class="wrap said">
+    <p class="wide h-md">Do not make the interview about you. <span class="hl">Make it about them.</span></p>
+    <p>My best tip is do not interrupt. Nod your head to acknowledge them, and listen. The answer will come when you least expect it. You have to let them drive the story.</p>
+    <p class="terms">From page 13</p>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap about">
+    <img src="jose-director-600.jpg" alt="Jose Perez on set behind a cinema camera" width="600" height="900" loading="lazy">
+    <div>
+      <h2 class="wide h-md">I'm Jose Perez</h2>
+      <p>I'm a director with more than 15 years behind the camera. My documentary The Life of Taurean Dorotae Lee streams on Tubi and Amazon Prime.</p>
+      <p>Inside the playbook I share how I prep people before an interview, why I take payment first and what I look for when I sit down to edit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="fog" id="buy">
+  <div class="wrap form-grid">
+    <div class="form-intro">
+      <h2 class="wide h-md">Get the playbook</h2>
+      <div class="price">$27</div>
+      <p>One PDF, 18 pages, with worksheets you can fill in and reuse for each client.</p>
+    </div>
+    <div class="buybox">
+      <div id="buyNow" hidden>
+        <a id="buyBtn" href="#buy" class="btn btn-red btn-wide">Buy the playbook, $27</a>
+      </div>
+      <div id="notify" style="width:100%">
+        <form id="notifyForm" action="https://formspree.io/f/xrevgqwy" method="POST">
+          <p>The playbook opens soon. Leave your email and I'll send you the link.</p>
+          <input type="hidden" name="_subject" value="Brand Film Playbook waitlist (joseperezfilms.com)">
+          <input type="hidden" name="site" value="joseperezfilms.com/playbook">
+          <input type="hidden" name="came_from" id="came_from" value="direct">
+          <div class="hp" aria-hidden="true"><label for="f-gotcha">Leave blank</label><input id="f-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+          <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <button type="submit" class="btn btn-red btn-wide" id="sendBtn">Email me the link</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <p class="fine"><strong>All sales are final.</strong> Because this is a digital download, there are no refunds. Results depend on your work and market, and no income is promised.</p>
+      <p class="fine">Trouble with your file? Email <a href="mailto:joseperezfilms@gmail.com">joseperezfilms@gmail.com</a>.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="grunge">
+  <div class="wrap foot">
+    <span>© 2026 Jose Perez Films · Made in Santa Clarita</span>
+    <span><a href="https://www.joseperezfilms.com/">joseperezfilms.com</a> · <a href="https://www.instagram.com/joseperezfilms" target="_blank" rel="noopener">Instagram</a> · <a href="https://youtube.com/@Perezandcofilms" target="_blank" rel="noopener">YouTube</a></span>
+  </div>
+</footer>
+
+<script>
+  // PASTE YOUR CHECKOUT LINK BETWEEN THE QUOTES (Gumroad, Stan or Stripe).
+  // While this is empty, the page collects emails instead of showing a buy button.
+  var BUY_LINK = "";
+
+  if (/^https:\/\//.test(BUY_LINK)) {
+    document.getElementById('buyBtn').href = BUY_LINK;
+    document.getElementById('heroBtn').textContent = 'Get the playbook, $27';
+    document.getElementById('navBtn').textContent = 'Get the playbook';
+    document.getElementById('buyNow').hidden = false;
+    document.getElementById('notify').hidden = true;
+  }
+
+  (function(){
+    var p = new URLSearchParams(location.search);
+    var src = p.get('from') || p.get('utm_source');
+    if (!src && /threads/i.test(document.referrer)) src = 'threads';
+    if (!src && /instagram/i.test(document.referrer)) src = 'instagram';
+    if (src) document.getElementById('came_from').value = src.slice(0, 60);
+  })();
+
+  var form = document.getElementById('notifyForm');
+  var status = document.getElementById('formStatus');
+  var btn = document.getElementById('sendBtn');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    btn.disabled = true; status.className = 'form-status'; status.textContent = 'Sending…';
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+      .then(function(r){
+        if (!r.ok) throw new Error('bad');
+        form.innerHTML = '<p role="status"><strong>You are on the list.</strong> I will email you when the playbook opens.</p>';
+      })
+      .catch(function(){
+        btn.disabled = false;
+        status.className = 'form-status err';
+        status.textContent = "That didn't go through. Try again, or email joseperezfilms@gmail.com.";
+      });
+  });
+</script>
+</body>
+</html>
