@@ -918,6 +918,7 @@
         <a href="#contact" class="btn btn-red btn-wide" id="ctaStart" onclick="trackConversion()">Start Your Story <span aria-hidden="true">&rarr;</span></a>
         <div>
           <a href="#" class="btn btn-line" id="ctaRent" aria-disabled="true" role="link" tabindex="0">Rent the Film</a>
+          <span class="rent-note" id="rentNote">Free through New Year&rsquo;s Day</span>
         </div>
       </div>
       <div class="cs-cta-links reveal">
@@ -1089,6 +1090,7 @@
   if (isSet(LINKS.hiway)) {
     ctaRent.href = LINKS.hiway; ctaRent.target = '_blank'; ctaRent.rel = 'noopener';
     ctaRent.removeAttribute('aria-disabled'); ctaRent.removeAttribute('role'); ctaRent.classList.add('btn-white'); ctaRent.classList.remove('btn-line');
+    ctaRent.textContent = 'Watch Free';
   } else {
     ctaRent.setAttribute('aria-label', 'Rent the film, coming soon');
     ctaRent.addEventListener('click', e => e.preventDefault());
